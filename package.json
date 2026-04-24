@@ -1,0 +1,6 @@
+{
+  "dependencies": {
+    "learnyounode": "^4.2.2",
+    "through2-map": "^4.0.0"
+  }
+}
